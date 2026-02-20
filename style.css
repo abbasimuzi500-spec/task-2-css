@@ -1,0 +1,30 @@
+body{
+    background-color: rgb(66, 233, 177);
+}
+div{
+    position: absolute;
+    top: 50px;
+    left: 500px;
+    
+}
+
+h1{
+    color: blue;
+    font-size: 50px;
+    text-align: center;
+}
+
+button{
+    width: 400px;
+    height: 50px;
+    line-height: 20px;
+    border-radius: 30px;
+    background-color: rgb(180, 84, 84);
+    color: white;
+    
+
+}
+a{
+    text-decoration: none;
+    color: white;
+}

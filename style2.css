@@ -1,0 +1,44 @@
+body{
+    background-color: aqua;
+    margin-left: 200px;
+    margin-right: 400px;
+    
+}
+
+#div1{
+    background-color: burlywood;
+    width: 600px;
+    /* display: inline-block; */
+    
+}
+div{
+    display: inline-block;
+}
+button{
+    background-color: burlywood;
+    position: absolute;
+    right: 160px;
+    
+}
+
+
+.navicon{
+    margin-left: 150px;
+}
+
+img{
+    height: 120px;
+    width: 120px;
+    float: left;
+    margin-right: 10px; 
+    margin-bottom: 5px;
+}
+h2{
+    font-size: 30px;
+}
+ol{
+    font-size: 18px;
+}
+ul{
+    font-size: 18px;
+}
